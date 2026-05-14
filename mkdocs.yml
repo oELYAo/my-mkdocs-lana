@@ -1,6 +1,6 @@
-site_name: My MkDocs Site
-site_description: A modern documentation website built with MkDocs
-site_author: Your Name
+site_name: SkillsNavigator.ai Documentation
+site_description: Product and user documentation for the SkillsNavigator.ai learning roadmap platform
+site_author: Lana Ermolaeva
 
 theme:
   name: material
@@ -35,5 +35,12 @@ markdown_extensions:
 
 nav:
   - Home: index.md
-  - Guide: guide.md
-  - About: about.md
+  - Product:
+      - Overview: product/overview.md
+      - Audience and Needs: product/audience.md
+      - MVP Scope: product/mvp-scope.md
+  - Research:
+      - Customer Journey Map: research/customer-journey-map.md
+      - Documentation Structure: research/documentation-structure.md
+  - Articles:
+      - How to Build a Learning Roadmap: articles/build-learning-roadmap.md
